@@ -1,0 +1,5 @@
+dados/
+dados-treino/
+__pycache__/
+*.pyc
+.claude/

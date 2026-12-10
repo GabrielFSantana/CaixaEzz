@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="CaixaEzz — caixa simples, offline e seguro para a loja do bairro">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12312f"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="barra" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity=".7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#fundo)"/>
+  <!-- colunas decorativas (lembram o gráfico do painel) -->
+  <g fill="url(#barra)">
+    <rect x="880" y="190" width="34" height="90" rx="6"/>
+    <rect x="926" y="150" width="34" height="130" rx="6"/>
+    <rect x="972" y="170" width="34" height="110" rx="6"/>
+    <rect x="1018" y="110" width="34" height="170" rx="6"/>
+    <rect x="1064" y="130" width="34" height="150" rx="6"/>
+    <rect x="1110" y="80" width="34" height="200" rx="6"/>
+    <rect x="1156" y="100" width="34" height="180" rx="6"/>
+  </g>
+  <!-- ícone -->
+  <g transform="translate(80 96)">
+    <rect width="128" height="128" rx="28" fill="#ffffff" fill-opacity=".12"/>
+    <path d="M32 48h64l-6 48H38z" fill="#fff"/>
+    <path d="M48 48v-8a16 16 0 0 1 32 0v8" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M54 72h20" stroke="#0f766e" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="240" y="160" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700">CaixaEzz</text>
+  <text x="244" y="208" fill="#c9ece7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28">Caixa simples, offline e seguro para a loja do bairro</text>
+  <text x="244" y="252" fill="#8fcfc6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">Vendas · Caixa · Fiado com WhatsApp · Relatórios · Dashboard</text>
+</svg>
